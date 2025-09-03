@@ -1,0 +1,6 @@
+personal_finance_chatbot/
+│
+├── app.py
+├── templates/
+│   └── index.html
+└── requirements.txt
